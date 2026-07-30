@@ -5,6 +5,7 @@ Thumbs.db
 *.iml
 .env
 .env.*
+!.env.example
 *.log
 .claude*
 node_modules
